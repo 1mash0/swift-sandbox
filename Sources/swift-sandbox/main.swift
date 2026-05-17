@@ -1,5 +1,4 @@
-// 最新1件だけ取得する
-let broadcast = Broadcast<Int>(bufferingPolicy: .bufferingNewest(1))
+let broadcast = Sample(bufferingPolicy: .bufferingNewest(1))
 
 let stream1 = await broadcast.stream()
 let stream2 = await broadcast.stream()
